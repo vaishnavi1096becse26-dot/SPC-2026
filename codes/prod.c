@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include<math.h>
+int main()
+{
+float a=0.5;
+float 
+
+
+int a=10, b=5,c;
+int product(int x, int y);
+int main(void)
+{
+c=product(a,b);
+printf("%i\n",c);
+return 0;
+}
+int product (int x, int y)
+{
+return (x*y);
+}
+
